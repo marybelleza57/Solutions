@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10213f">
+  <title>Panel de gestión | DevCore Solutions</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span><span>Dev<span class="brand-accent">Core</span><small>Solutions S.A.C.</small></span></a>
+  <nav id="menu" aria-label="Menú del portal"></nav>
+  <span id="quien" class="user-label"></span>
+  <button class="btn btn-sm" id="salir" type="button">Cerrar sesión</button>
+</header>
+<main class="pnl" id="vista" aria-live="polite"></main>
+<footer id="pie"></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/modelos.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/boleta.js"></script>
+<script src="js/panel.js"></script>
+<script>new Panel();</script>
+</body>
+</html>

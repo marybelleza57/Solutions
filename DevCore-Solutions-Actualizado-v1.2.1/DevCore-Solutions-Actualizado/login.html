@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10213f">
+  <title>Acceso al portal | DevCore Solutions</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="login-page">
+  <aside class="login-aside">
+    <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span><span>Dev<span class="brand-accent">Core</span><small>Solutions S.A.C.</small></span></a>
+    <h1>Tu espacio de servicios tecnológicos</h1>
+    <p>Ingresa al portal para contratar servicios, revisar tus compras y descargar las boletas de esta demostración.</p>
+    <img src="assets/images/hero-devcore.webp" alt="Equipo DevCore colaborando en un proyecto de software">
+    <ul class="login-benefits">
+      <li>Catálogo de servicios</li>
+      <li>Historial de compras</li>
+      <li>Boletas PDF de demostración</li>
+      <li>Acceso según perfil</li>
+    </ul>
+  </aside>
+  <main class="login-main">
+    <section class="login-card">
+      <h2>Bienvenido</h2>
+      <p>Accede con tu cuenta o regístrate como cliente.</p>
+      <div class="tabs">
+        <button type="button" id="tL" class="activo">Iniciar sesión</button>
+        <button type="button" id="tR">Crear cuenta</button>
+      </div>
+      <form id="fL" class="form-stack">
+        <label>Usuario o correo<input id="lu" required autocomplete="username" placeholder="Tu usuario o correo"></label>
+        <label>Contraseña<input id="lp" type="password" required autocomplete="current-password" placeholder="Tu contraseña"></label>
+        <button class="btn" type="submit">Ingresar al portal <span aria-hidden="true">→</span></button>
+        <p class="form-error" id="eL" role="alert"></p>
+      </form>
+      <form id="fR" class="form-stack" hidden>
+        <label>Nombre completo<input id="rn" required maxlength="90" autocomplete="name"></label>
+        <div class="form-two">
+          <label>DNI<input id="rd" required inputmode="numeric" maxlength="8" pattern="[0-9]{8}" placeholder="8 dígitos"></label>
+          <label>Teléfono<input id="rt" type="tel" maxlength="20" autocomplete="tel"></label>
+        </div>
+        <label>Correo electrónico<input id="rm" type="email" required maxlength="120" autocomplete="email"></label>
+        <label>Usuario<input id="ru" required maxlength="40" autocomplete="username"></label>
+        <div class="form-two">
+          <label>Contraseña<input id="rc" type="password" required minlength="6" autocomplete="new-password"></label>
+          <label>Confirmar contraseña<input id="rc2" type="password" required minlength="6" autocomplete="new-password"></label>
+        </div>
+        <label class="checkbox-label"><input type="checkbox" id="rAcepta" required> Acepto el uso de datos únicamente para esta demostración académica.</label>
+        <button class="btn" type="submit">Crear cuenta</button>
+        <p class="form-error" id="eR" role="alert"></p>
+      </form>
+      <div class="demo-credentials"><strong>Acceso de administrador para la exposición:</strong><br>Usuario: <b>admin</b> · Contraseña: <b>admin</b></div>
+      <a class="back-link" href="index.html">← Volver a la página principal</a>
+    </section>
+  </main>
+</div>
+<footer class="login-footer">DevCore Solutions S.A.C. · Proyecto académico UTP · Datos guardados localmente en el navegador.</footer>
+<script src="js/modelos.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
